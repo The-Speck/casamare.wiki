@@ -1,0 +1,1 @@
+CasaMare, a Zillow clone, is an application to find houses to buy, rent or sell. It has an interactive map and listings side-by-side for quick viewing or to check in-depth descriptions.
