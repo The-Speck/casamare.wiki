@@ -22,10 +22,21 @@
 
 ![HouseIndex](https://imgur.com/64GiQyE.png)
 
-* HouseShowMap and HouseIndex
-  * State: house
+* HouseShowContainer and HouseShow
+  * State: house[:id]
 
+![HouseShow](https://i.imgur.com/tUbH3ef.png)
 
+* HouseFormContainer and HouseNew
+  * State: errors.houseForm
+
+![HouseCreate](https://i.imgur.com/YSkQCns.png)
+
+## Session
+* SessionFormContainer + SessionForm
+  * State: errors.login
+
+![SessionCreate](https://i.imgur.com/tTgtfgu.png)
 
 
 
