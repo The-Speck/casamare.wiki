@@ -23,6 +23,7 @@
 | `beds` | integer | not null, indexed |
 | `baths` | integer | not null, indexed |
 | `price` | integer | not null, indexed |
+| `sale` | boolean | not null |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -34,6 +35,7 @@
 * index on `bed`
 * index on `baths`
 * index on `price`
+* `sale, default: false`
 
 ## Saved Houses
 
