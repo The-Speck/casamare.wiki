@@ -1,4 +1,4 @@
-`
+```javascript
 {
   entities: {
     houses: {
@@ -58,4 +58,4 @@
   },
   session: { currentUserId: 11 }
 }
-`
+```
