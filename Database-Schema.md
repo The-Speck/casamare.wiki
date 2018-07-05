@@ -20,6 +20,9 @@
 | `address` | string | not null, unique |
 | `latitude` | float | not null, indexed |
 | `longitude` | float | not null, indexed |
+| `beds` | integer | not null, indexed |
+| `baths` | integer | not null, indexed |
+| `price` | integer | not null, indexed |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -28,6 +31,9 @@
 * index on `owner_id`
 * index on `[latitude, longitude], unique: true`
 * index on `longitude`
+* index on `bed`
+* index on `baths`
+* index on `price`
 
 ## Saved Houses
 
