@@ -1,4 +1,5 @@
-`{
+`
+{
   entities: {
     houses: {
       1: {
@@ -56,4 +57,5 @@
     search: ["address is out of bounds or doesn't exist"]
   },
   session: { currentUserId: 11 }
-}`
+}
+`
