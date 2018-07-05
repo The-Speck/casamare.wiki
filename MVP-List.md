@@ -4,6 +4,9 @@ CasaMare, a Zillow clone, is an application to find houses to buy, rent or sell.
 ## 2. Site to be hosted on Heroku
 ## 3. Production README
 ## 4. Property Show/Edit/Create Page
+## 5. Functional Map and listing Page
+## 6. Functional Search features
+## 7. Functional filter features
 
 ## 1. User can lookup houses for sale/rent
 ## 2. User can filter houses by selected parameters
