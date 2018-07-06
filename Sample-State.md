@@ -25,22 +25,11 @@
         author_id: 25
       }
     },
-    saves: {
-      1: {
-        id: 1,
-        home_id: 2,
-        user_id: 11
-      },
-      2: {
-        id: 2,
-        home_id: 1,
-        user_id: 11
-      }
-    },
     users: {
       11: {
         id: 11,
         email: "alex@gmail.com",
+        savedHomes: [2, 1]
       },
       25: {
         id: 25,
@@ -59,3 +48,5 @@
   session: { currentUserId: 11 }
 }
 ```
+
+NOTE: Only the current user's saved homes will in state.
