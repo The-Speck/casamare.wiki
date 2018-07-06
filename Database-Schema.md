@@ -12,7 +12,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Houses
+## Homes
 
 | Column Name | Data Type | Details |
 | --- | :---: | ---|
@@ -37,17 +37,17 @@
 * index on `price`
 * `sale, default: false`
 
-## Saved Houses
+## Saved Homes
 
 | Column Name | Data Type | Details |
 | --- | :---: | ---|
 | `id` | integer | not null, primary key |
 | `user_id` | string | not null, indexed, foreign key |
-| `house_id` | float | not null, indexed, foreign key |
+| `home_id` | float | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `user_id` references `users`
-* `house_id` references `houses`
-* index on `[:house_id, :user_id], unique: true`
+* `home_id` references `homes`
+* index on `[:home_id, :user_id], unique: true`
 * index on `user_id, unique: true` 
