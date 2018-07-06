@@ -17,8 +17,8 @@
 * `DELETE /api/homes/:id` - remove a home
 
 ### `saved homes`
-* `POST /api/homes/:homes_id/likes` - save a home
-* `DELETE /api/homes/:homes_id/likes` - unsave a home
+* `POST /api/homes/:homes_id/saves` - save a home
+* `DELETE /api/homes/:homes_id/saves` - unsave a home
 
 Note: saves does not include a GET route because we will have these routes render the api/homes/show.json.jbuilder view. See Sample State.
 
