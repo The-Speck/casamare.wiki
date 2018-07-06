@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    houses: {
+    homes: {
       1: {
         id: 1,
         address: "1600 Pennsylvania Ave NW, Washington, DC 20500",
@@ -28,12 +28,12 @@
     saves: {
       1: {
         id: 1,
-        house_id: 2,
+        home_id: 2,
         user_id: 11
       },
       2: {
         id: 2,
-        house_id: 1,
+        home_id: 1,
         user_id: 11
       }
     },
@@ -53,7 +53,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    houseForm: ["House information cannot be blank"],
+    homeForm: ["Home information cannot be blank"],
     search: ["address is out of bounds or doesn't exist"]
   },
   session: { currentUserId: 11 }
