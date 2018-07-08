@@ -33,7 +33,7 @@
       },
       25: {
         id: 25,
-        username: "alice@yahoo.com"
+        email: "alice@yahoo.com"
       }
     }
   },
@@ -43,10 +43,10 @@
   errors: {
     login: ["Incorrect username/password combination"],
     homeForm: ["Home information cannot be blank"],
-    search: ["address is out of bounds or doesn't exist"]
+    search: ["Address is out of bounds or doesn't exist"]
   },
   session: { currentUserId: 11 }
 }
 ```
 
-NOTE: Only the current user's saved homes will in state.
+NOTE: Only the current user's saved homes will be in state.
