@@ -11,6 +11,7 @@
         baths: 15,
         price: 1,
         sale: true,
+        rent: true,
         author_id: 11
       },
       2: {
@@ -22,6 +23,7 @@
         baths: 1,
         price: 28000,
         sale: false,
+        rent: true,
         author_id: 25
       }
     },
