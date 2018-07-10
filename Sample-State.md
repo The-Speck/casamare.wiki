@@ -43,7 +43,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    sessionErrors: ["Incorrect username/password combination"],
     homeForm: ["Home information cannot be blank"],
     search: ["Address is out of bounds or doesn't exist"]
   },
