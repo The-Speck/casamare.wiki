@@ -51,4 +51,4 @@
 * `user_id` references `users`
 * `home_id` references `homes`
 * index on `[:home_id, :user_id], unique: true`
-* index on `user_id, unique: true` 
+* index on `user_id` 
