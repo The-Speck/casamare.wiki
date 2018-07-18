@@ -43,8 +43,8 @@
 | Column Name | Data Type | Details |
 | --- | :---: | ---|
 | `id` | integer | not null, primary key |
-| `user_id` | string | not null, indexed, foreign key |
-| `home_id` | float | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `home_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
